@@ -1,0 +1,16 @@
+# Binaries for programs and plugins
+/bin/
+# Build output
+/dist/
+# Vendor
+/vendor/
+# Go workspace
+go.work
+# Environment files
+.env
+.env.local
+# IDE
+.vscode/
+.idea/
+# OS files
+.DS_Store
