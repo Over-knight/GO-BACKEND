@@ -9,13 +9,13 @@ import (
 	"github.com/gin-gonic/gin"
 )
 
-// Server holds all dependencies for API handlers
+
 type Server struct {
 	Store  *store.Store
 	Config *config.Config
 }
 
-// NewServer creates a new Server instance
+
 func NewServer(store *store.Store, cfg *config.Config) *Server {
 	return &Server{
 		Store:  store,
